@@ -1,0 +1,51 @@
+# Pushfold
+
+> Pushfold is a free, open-source push/fold and ICM calculator for Windows, macOS and Linux that tells you shove or fold for your hand, the stacks and the payout structure.
+
+Pushfold is a desktop study tool for short-stacked tournament poker (sit & go bubbles, final tables, satellites, hyper-turbos). The user types a spot: their two cards, the players in order of action with their stacks, the blinds and ante, and the payout. Pushfold answers with one word, SHOVE or FOLD (or CALL or FOLD when facing an all-in), and shows the full range on a 13x13 grid with its share of all starting hands.
+
+Prize equity uses the Independent Chip Model, Malmuth-Harville method. Ranges are push/fold equilibrium ranges with a single-caller approximation (once one player calls, everyone behind folds) and card removal. Not modelled: limps, small raises, multi-way all-ins, side pots and future hands. Pushfold never reads a poker client, the screen or a hand in play; every spot is typed by the user, after the game.
+
+## Key facts
+
+- Price: free, no ads, no account, no paid tier
+- License: MIT
+- Platforms: Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb)
+- Version: 1.0.0 (2026-11-27)
+- Model: ICM (Malmuth-Harville) + push/fold equilibrium, single-caller approximation, 2 to 9 players, up to 9 paid places, optional ante
+- Payout presets: winner takes all, 65/35, 50/30/20, 40/30/20/10, satellite with equal seats, custom
+- Offline/privacy: saved spots in one local SQLite file, no cloud, no telemetry; the only network request is a daily update check that can be switched off
+- Built with: Tauri 2, Rust, SQLite, TypeScript
+- Audience: adults (18+); for study and for use where online poker is legal
+- Use during a real-money hand: no. Most rooms count a calculator used during a hand as real-time assistance; room rules differ and change (at time of writing, late 2026)
+- Not affiliated with PokerStars, GGPoker or any poker room
+
+## Worked examples (illustrative ranges from the design model)
+
+- Cutoff 5.4 bb, BTN 8.5, SB 5.3, BB 3.4, blinds 200/400, payout 50/30/20, K♠9♠: SHOVE. Range 24% (33+, A2s+, K9s+, Q9s+, J9s+, T9s, A7o+, A5o, A4o, KTo+, QJo). Prize equity 26.68% shove vs 26.60% fold.
+- Same spot, J♥10♦: FOLD (shove is worth 0.05% of the pool less). With 6.9 bb in the cutoff it becomes a shove.
+- Big blind 5.8 bb with A♦J♣ facing a small-blind shove of 7.4 bb, CO 3.0 and BTN 6.3 folded, 50/30/20: CALL. Calling range 10% (66+, A8s+, KTs+, ATo+); 56% with winner takes all.
+- ICM: 5,000 / 3,000 / 2,000 chips, $1,000 paid 50/30/20 → $383.93 / $327.50 / $288.57.
+
+## Common questions
+
+- Is Pushfold free? — Yes. It is free and open source under the MIT licence, with no account and no advertising.
+- What is a push/fold calculator? — It tells a short stack whether to go all in or fold and which hands do so, assuming every player can only shove or fold.
+- What is ICM? — The Independent Chip Model turns tournament stacks into shares of the prize pool; Pushfold uses the Malmuth-Harville method.
+- Why is the ICM range tighter than a Nash chart? — Most charts are chip-EV; on a bubble losing chips costs more prize equity than winning them gains.
+- What does single-caller approximation mean? — Pushfold assumes that once one player calls a shove, everyone behind folds.
+- Can I use Pushfold while I play? — No. It is a study tool for after the game and never reads a poker client.
+- Does it work for cash games? — Only for very short stacks, with the payout set to winner takes all (chip EV).
+- Where is the data stored? — On the user's computer in one local file; nothing is uploaded.
+- How is it different from ICMIZER or HoldemResources Calculator? — Pushfold is free, open source, offline and plain; those paid tools offer deeper models such as future-game simulation.
+
+## Links
+
+- [README](https://github.com/CyanMillerSaw/poker-pushfold#readme): three worked spots, ICM in five lines, the model and its limits, download and FAQ
+- [Download](https://github.com/CyanMillerSaw/poker-pushfold/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [Design notes](https://github.com/CyanMillerSaw/poker-pushfold/blob/main/design/DESIGN.md): palette, screens and the list of things to verify before publishing
+- [README en español](https://github.com/CyanMillerSaw/poker-pushfold/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/CyanMillerSaw/poker-pushfold/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/CyanMillerSaw/poker-pushfold/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/CyanMillerSaw/poker-pushfold/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/CyanMillerSaw/poker-pushfold/blob/main/README.th.md): Thai version of the README
