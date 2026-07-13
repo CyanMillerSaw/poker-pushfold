@@ -1,0 +1,49 @@
+name: Bug report
+description: A wrong answer, a crash or something that does not work in Pushfold
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/CyanMillerSaw/poker-pushfold/issues) first.
+        For a wrong answer, *Saved → Copy as text* puts the whole spot on the clipboard.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Cutoff, K9s, stacks 5.4 / 8.5 / 5.3 / 3.4 bb  2. Blinds 200/400, payout 50/30/20  3. Pushfold says SHOVE, 24% of hands  4. I expected FOLD because ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Shove or fold answer, Call or fold answer, Range grid, Payouts, Saved spots, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: spot
+    attributes:
+      label: The spot
+      description: Hand, seat, every stack in order of action, blinds and ante, payout. Paste the text from "Copy as text" if you can.
+      render: text
+  - type: input
+    id: source
+    attributes:
+      label: Where does the expected answer come from?
+      placeholder: "another calculator (name and version), a published chart, my own maths"
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pushfold version
+      placeholder: "1.0.0"
+    validations:
+      required: true

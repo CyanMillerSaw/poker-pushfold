@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Pushfold — free push fold calculator and ICM calculator</title>
+  <desc id="d">Four hands from the cutoff with 5.4 big blinds on a three-paid bubble: K9 suited and A5 offsuit shove, J10 offsuit and 98 suited fold.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .h{opacity:0;animation:12s step-end infinite}
+    .h0{animation-name:h0}@keyframes h0{0%{opacity:1}25.0%,100%{opacity:0}}
+    .h1{animation-name:h1}@keyframes h1{0%{opacity:0}25.0%{opacity:1}50.0%,100%{opacity:0}}
+    .h2{animation-name:h2}@keyframes h2{0%{opacity:0}50.0%{opacity:1}75.0%,100%{opacity:0}}
+    .h3{animation-name:h3}@keyframes h3{0%{opacity:0}75.0%{opacity:1}100.0%,100%{opacity:0}}
+  </style>
+  <rect width="1280" height="400" fill="#0e0f10"/>
+  <rect x="62" y="56" width="28" height="28" fill="none" stroke="#ecebe7" stroke-width="2.6"/>
+  <path d="M67.5 78.5V61.5h17z" fill="#ff4438"/>
+  <text x="104" y="77" font-size="21" font-weight="700" fill="#ecebe7">Pushfold</text>
+  <text x="60" y="186" font-size="54" font-weight="700" fill="#ecebe7">Shove or fold.</text>
+  <text x="62" y="236" font-size="20" fill="#a3a49f">Free push/fold and ICM calculator</text>
+  <text x="62" y="268" font-size="15" fill="#6b6d71">Your hand · the stacks · the payout → one answer and the range</text>
+  <text x="62" y="344" font-size="14" fill="#6b6d71">Windows · macOS · Linux · open source</text>
+  <rect x="620" y="56" width="600" height="288" fill="#141517" stroke="#2a2b30"/>
+  <text x="652" y="98" font-size="12" font-weight="600" letter-spacing="2" fill="#6b6d71">CUTOFF · 5.4 BB · 50/30/20</text>
+  <g class="h h0">
+    <rect x="652" y="130" width="76" height="102" fill="#f2f1ec"/><text x="664" y="174" font-size="40" font-weight="700" fill="#141414" letter-spacing="-1">K</text><text x="664" y="214" font-size="28" fill="#141414">♠</text><rect x="740" y="130" width="76" height="102" fill="#f2f1ec"/><text x="752" y="174" font-size="40" font-weight="700" fill="#141414" letter-spacing="-1">9</text><text x="752" y="214" font-size="28" fill="#141414">♠</text>
+    <rect x="860" y="130" width="328" height="102" fill="#ff4438"/>
+    <text x="1024" y="203" font-size="64" font-weight="800" text-anchor="middle" fill="#1c0705">SHOVE</text>
+    <text x="652" y="284" font-size="17" fill="#a3a49f">Going all in wins more than folding.</text>
+  </g>
+  <g class="h h1">
+    <rect x="652" y="130" width="76" height="102" fill="#f2f1ec"/><text x="664" y="174" font-size="40" font-weight="700" fill="#d92b20" letter-spacing="-1">J</text><text x="664" y="214" font-size="28" fill="#d92b20">♥</text><rect x="740" y="130" width="76" height="102" fill="#f2f1ec"/><text x="752" y="174" font-size="40" font-weight="700" fill="#1d6fe0" letter-spacing="-1">10</text><text x="752" y="214" font-size="28" fill="#1d6fe0">♦</text>
+    <rect x="860" y="130" width="328" height="102" fill="#222327"/>
+    <text x="1024" y="203" font-size="64" font-weight="800" text-anchor="middle" fill="#ecebe7">FOLD</text>
+    <text x="652" y="284" font-size="17" fill="#a3a49f">Folding keeps more of the prize.</text>
+  </g>
+  <g class="h h2">
+    <rect x="652" y="130" width="76" height="102" fill="#f2f1ec"/><text x="664" y="174" font-size="40" font-weight="700" fill="#17924a" letter-spacing="-1">A</text><text x="664" y="214" font-size="28" fill="#17924a">♣</text><rect x="740" y="130" width="76" height="102" fill="#f2f1ec"/><text x="752" y="174" font-size="40" font-weight="700" fill="#1d6fe0" letter-spacing="-1">5</text><text x="752" y="214" font-size="28" fill="#1d6fe0">♦</text>
+    <rect x="860" y="130" width="328" height="102" fill="#ff4438"/>
+    <text x="1024" y="203" font-size="64" font-weight="800" text-anchor="middle" fill="#1c0705">SHOVE</text>
+    <text x="652" y="284" font-size="17" fill="#a3a49f">Going all in wins more than folding.</text>
+  </g>
+  <g class="h h3">
+    <rect x="652" y="130" width="76" height="102" fill="#f2f1ec"/><text x="664" y="174" font-size="40" font-weight="700" fill="#d92b20" letter-spacing="-1">9</text><text x="664" y="214" font-size="28" fill="#d92b20">♥</text><rect x="740" y="130" width="76" height="102" fill="#f2f1ec"/><text x="752" y="174" font-size="40" font-weight="700" fill="#d92b20" letter-spacing="-1">8</text><text x="752" y="214" font-size="28" fill="#d92b20">♥</text>
+    <rect x="860" y="130" width="328" height="102" fill="#222327"/>
+    <text x="1024" y="203" font-size="64" font-weight="800" text-anchor="middle" fill="#ecebe7">FOLD</text>
+    <text x="652" y="284" font-size="17" fill="#a3a49f">Folding keeps more of the prize.</text>
+  </g>
+  <text x="652" y="316" font-size="14" fill="#6b6d71">Shove range here: 24% of hands (ICM, Malmuth-Harville)</text>
+</svg>

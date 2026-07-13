@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community chat
+    url: https://github.com/DISCORD_INVITE
+    about: Quick help with spots, payouts and settings.
+  - name: Ideas and votes
+    url: https://github.com/CyanMillerSaw/poker-pushfold/discussions/categories/ideas
+    about: Suggest and upvote features.
+  - name: Security vulnerability
+    url: https://github.com/CyanMillerSaw/poker-pushfold/security/advisories/new
+    about: Please report security issues privately.
