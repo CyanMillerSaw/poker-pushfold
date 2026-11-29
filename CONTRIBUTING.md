@@ -26,16 +26,16 @@ npm install
 npm run tauri dev
 ```
 
-The numbers in the mock-ups come from the small reference model in `design/model/` (Node.js, no dependencies):
+The numbers in the mock-ups come from the small reference model in the reference model (Node.js, no dependencies):
 ```bash
-node design/model/spots.js          # prints every spot used in the screenshots and the README
+node the reference model          # prints every spot used in the screenshots and the README
 ```
 
 ## What a good pull request looks like
 - One topic per PR, with a short description and a linked issue.
 - Solver changes come with numbers: the three worked spots from the README before and after, plus the heads-up chip-EV check at 10 bb (it should stay close to the published Nash values, about 58% shove and 37% call).
 - No new network requests. Pushfold is offline; the only request is the update check.
-- UI changes follow `design notes`: SF Pro and SF Mono by name with the system stack after them, one flat accent `#ff4438`, sharp corners, flat fills, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
+- UI changes follow `design notes`: SF Pro and SF Mono by name with the system stack after them, one flat accent `#ff4438`, sharp corners, flat fills, no emoji in the UI. Re-render the screenshots with `re-render the screenshots`
 - Update `CHANGELOG.md` under **Unreleased**.
 
 ## Translations

@@ -13,7 +13,6 @@ Pushfold حاسبة push/fold وICM مجانية ومفتوحة المصدر ل�
 اكتب الموقف. تحصل على كلمة واحدة، **SHOVE** أو **FOLD**، ومعها النطاق (range) كاملًا على شبكة 13×13. إنها **حاسبة push fold** و**حاسبة ICM** وأداة **Nash push/fold** لمرحلة **فقاعة SNG** ولعب البطولات بستاك قصير، من دون أي رقم لم تطلبه.
 
 [![أحدث إصدار من Pushfold](https://img.shields.io/github/v/release/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=ff4438&label=release)](https://github.com/CyanMillerSaw/poker-pushfold/releases/latest)
-[![إجمالي تنزيلات Pushfold](https://img.shields.io/github/downloads/CyanMillerSaw/poker-pushfold/total?style=flat-square&labelColor=141517&color=222327&label=downloads)](https://github.com/CyanMillerSaw/poker-pushfold/releases)
 [![نجوم Pushfold على GitHub](https://img.shields.io/github/stars/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=222327)](https://github.com/CyanMillerSaw/poker-pushfold/stargazers)
 [![رخصة MIT](https://img.shields.io/badge/license-MIT-222327?style=flat-square&labelColor=141517)](LICENSE)
 ![Windows وmacOS وLinux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-222327?style=flat-square&labelColor=141517)
@@ -73,9 +72,9 @@ Pushfold حاسبة push/fold وICM مجانية ومفتوحة المصدر ل�
 <a id="spots"></a>
 ## ثلاثة مواقف محلولة
 
-المواقف الثلاثة مأخوذة من لقطات الشاشة وملفات GIF في هذا المستودع ومن نموذج التصميم في [`design/model/`](design/model/spots.js). حصة الجوائز (prize equity) معروضة كنسبة من مجموع الجوائز.
+المواقف الثلاثة مأخوذة من لقطات الشاشة وملفات GIF في هذا المستودع ومن نموذج التصميم في the reference model. حصة الجوائز (prize equity) معروضة كنسبة من مجموع الجوائز.
 
-> **النطاقات أدناه توضيحية.** مصدرها نموذج صغير بُني لرسم التصاميم (equity بطريقة Monte Carlo، وfictitious play على 169 فئة من الأيدي). قد يختلف المحرك الذي سيصدر بيد أو يدين عند حافة النطاق. راجع [Verify before publishing](design/DESIGN.md#verify-before-publishing).
+> **النطاقات أدناه توضيحية.** مصدرها نموذج صغير بُني لرسم التصاميم (equity بطريقة Monte Carlo، وfictitious play على 169 فئة من الأيدي). قد يختلف المحرك الذي سيصدر بيد أو يدين عند حافة النطاق. راجع [Verify before publishing](the design notes).
 
 ### الموقف 1 — K♠ 9♠ من مقعد الـ cutoff في مرحلة الفقاعة
 
@@ -338,7 +337,7 @@ Pushfold مجاني ومفتوح المصدر ويعمل دون إنترنت و�
 <a id="built-with"></a>
 ## التقنيات المستخدمة
 
-Tauri 2 مع نواة بلغة Rust للـ ICM ولحلّال التوازن، وSQLite للمواقف المحفوظة، وواجهة بلغة TypeScript. مصدر تصميم كل شاشة موجود في [`design/`](design/DESIGN.md).
+Tauri 2 مع نواة بلغة Rust للـ ICM ولحلّال التوازن، وSQLite للمواقف المحفوظة، وواجهة بلغة TypeScript. مصدر تصميم كل شاشة موجود في the design notes.
 
 <a id="contributing"></a>
 ## المساهمة

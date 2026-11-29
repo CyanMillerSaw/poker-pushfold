@@ -9,7 +9,6 @@ Pushfold is a free, open-source push/fold and ICM calculator for Windows, macOS 
 Type the spot. Get one word, **SHOVE** or **FOLD**, and the whole range behind it on a 13×13 grid. A **push fold calculator**, an **ICM calculator** and a **Nash push/fold** solver for the **SNG bubble** and short-stacked tournament play, without a single number you did not ask for.
 
 [![Latest release of Pushfold](https://img.shields.io/github/v/release/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=ff4438&label=release)](https://github.com/CyanMillerSaw/poker-pushfold/releases/latest)
-[![Pushfold total downloads](https://img.shields.io/github/downloads/CyanMillerSaw/poker-pushfold/total?style=flat-square&labelColor=141517&color=222327&label=downloads)](https://github.com/CyanMillerSaw/poker-pushfold/releases)
 [![Pushfold GitHub stars](https://img.shields.io/github/stars/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=222327)](https://github.com/CyanMillerSaw/poker-pushfold/stargazers)
 [![MIT license](https://img.shields.io/badge/license-MIT-222327?style=flat-square&labelColor=141517)](LICENSE)
 ![Windows, macOS and Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-222327?style=flat-square&labelColor=141517)
@@ -71,9 +70,9 @@ Pairs run down the diagonal, suited hands sit above it, offsuit hands below it. 
 <a id="spots"></a>
 ## Three worked spots
 
-All three come from the screenshots and GIFs in this repo and from the design model in [`design/model/`](design/model/spots.js). Prize equity is shown as a share of the prize pool.
+All three come from the screenshots and GIFs in this repo and from the design model in the reference model. Prize equity is shown as a share of the prize pool.
 
-> **The ranges below are illustrative.** They come from a small model built to draw the mock-ups (Monte Carlo equities, fictitious play over the 169 hand classes). The shipped engine may differ by a hand or two at the edge of a range. See [Verify before publishing](design/DESIGN.md#verify-before-publishing).
+> **The ranges below are illustrative.** They come from a small model built to draw the mock-ups (Monte Carlo equities, fictitious play over the 169 hand classes). The shipped engine may differ by a hand or two at the edge of a range. See [Verify before publishing](the design notes).
 
 ### Spot 1 — K♠ 9♠ from the cutoff on the bubble
 
@@ -336,7 +335,7 @@ Pushfold is free, open source, offline and deliberately plain: one spot, one ans
 <a id="built-with"></a>
 ## Built with
 
-Tauri 2 with a Rust core for ICM and the equilibrium solver, SQLite for saved spots and a TypeScript interface. The design source for every screen is in [`design/`](design/DESIGN.md).
+Tauri 2 with a Rust core for ICM and the equilibrium solver, SQLite for saved spots and a TypeScript interface. The design source for every screen is in the design notes.
 
 <a id="contributing"></a>
 ## Contributing

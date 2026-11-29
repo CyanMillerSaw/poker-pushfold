@@ -9,7 +9,6 @@ Pushfold es una calculadora push/fold e ICM gratis y de código abierto para Win
 Escribe la situación. Recibes una sola palabra, **SHOVE** o **FOLD**, y todo el rango detrás de ella en una cuadrícula de 13×13. Una **calculadora push fold**, una **calculadora ICM** y un solver **Nash push/fold** para la **burbuja de SNG** y el juego de torneo con stack corto, sin un solo número que no hayas pedido.
 
 [![Última versión de Pushfold](https://img.shields.io/github/v/release/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=ff4438&label=release)](https://github.com/CyanMillerSaw/poker-pushfold/releases/latest)
-[![Descargas totales de Pushfold](https://img.shields.io/github/downloads/CyanMillerSaw/poker-pushfold/total?style=flat-square&labelColor=141517&color=222327&label=downloads)](https://github.com/CyanMillerSaw/poker-pushfold/releases)
 [![Estrellas de Pushfold en GitHub](https://img.shields.io/github/stars/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=222327)](https://github.com/CyanMillerSaw/poker-pushfold/stargazers)
 [![Licencia MIT](https://img.shields.io/badge/license-MIT-222327?style=flat-square&labelColor=141517)](LICENSE)
 ![Windows, macOS y Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-222327?style=flat-square&labelColor=141517)
@@ -71,9 +70,9 @@ Las parejas van por la diagonal, las manos del mismo palo (suited) quedan encima
 <a id="spots"></a>
 ## Tres situaciones resueltas
 
-Las tres salen de las capturas y GIF de este repositorio y del modelo de diseño en [`design/model/`](design/model/spots.js). La equity de premios se muestra como porcentaje del bote de premios.
+Las tres salen de las capturas y GIF de este repositorio y del modelo de diseño en the reference model. La equity de premios se muestra como porcentaje del bote de premios.
 
-> **Los rangos de abajo son ilustrativos.** Salen de un modelo pequeño construido para dibujar los mock-ups (equities por Monte Carlo, fictitious play sobre las 169 clases de manos). El motor que se publique puede diferir en una o dos manos en el borde de un rango. Consulta [Verify before publishing](design/DESIGN.md#verify-before-publishing).
+> **Los rangos de abajo son ilustrativos.** Salen de un modelo pequeño construido para dibujar los mock-ups (equities por Monte Carlo, fictitious play sobre las 169 clases de manos). El motor que se publique puede diferir en una o dos manos en el borde de un rango. Consulta [Verify before publishing](the design notes).
 
 ### Situación 1 — K♠ 9♠ desde el cutoff en la burbuja
 
@@ -336,7 +335,7 @@ Pushfold es gratis, de código abierto, funciona sin conexión y es sencillo a p
 <a id="built-with"></a>
 ## Hecho con
 
-Tauri 2 con un núcleo en Rust para el ICM y el solver de equilibrio, SQLite para las situaciones guardadas y una interfaz en TypeScript. El diseño fuente de cada pantalla está en [`design/`](design/DESIGN.md).
+Tauri 2 con un núcleo en Rust para el ICM y el solver de equilibrio, SQLite para las situaciones guardadas y una interfaz en TypeScript. El diseño fuente de cada pantalla está en the design notes.
 
 <a id="contributing"></a>
 ## Contribuir

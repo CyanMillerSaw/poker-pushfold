@@ -9,7 +9,6 @@ Pushfold Windows, macOS और Linux के लिए एक फ़्री, �
 स्पॉट टाइप करें। जवाब में एक ही शब्द मिलेगा, **SHOVE** या **FOLD**, और उसके पीछे की पूरी range 13×13 ग्रिड पर। यह एक **push fold कैलकुलेटर**, एक **ICM कैलकुलेटर** और **Nash push/fold** सॉल्वर है, **SNG बबल** और short stack वाले टूर्नामेंट खेल के लिए, बिना कोई ऐसा नंबर दिखाए जो आपने माँगा ही नहीं।
 
 [![Pushfold का नया रिलीज़](https://img.shields.io/github/v/release/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=ff4438&label=release)](https://github.com/CyanMillerSaw/poker-pushfold/releases/latest)
-[![Pushfold के कुल डाउनलोड](https://img.shields.io/github/downloads/CyanMillerSaw/poker-pushfold/total?style=flat-square&labelColor=141517&color=222327&label=downloads)](https://github.com/CyanMillerSaw/poker-pushfold/releases)
 [![GitHub पर Pushfold के stars](https://img.shields.io/github/stars/CyanMillerSaw/poker-pushfold?style=flat-square&labelColor=141517&color=222327)](https://github.com/CyanMillerSaw/poker-pushfold/stargazers)
 [![MIT लाइसेंस](https://img.shields.io/badge/license-MIT-222327?style=flat-square&labelColor=141517)](LICENSE)
 ![Windows, macOS और Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-222327?style=flat-square&labelColor=141517)
@@ -71,9 +70,9 @@ Pairs तिरछी लाइन (diagonal) पर हैं, suited हाथ
 <a id="spots"></a>
 ## तीन हल किए गए स्पॉट
 
-तीनों इस repo के स्क्रीनशॉट और GIF से, और [`design/model/`](design/model/spots.js) के डिज़ाइन मॉडल से लिए गए हैं। प्राइज़ equity को prize pool के हिस्से के रूप में दिखाया गया है।
+तीनों इस repo के स्क्रीनशॉट और GIF से, और the reference model के डिज़ाइन मॉडल से लिए गए हैं। प्राइज़ equity को prize pool के हिस्से के रूप में दिखाया गया है।
 
-> **नीचे दी गई ranges सिर्फ़ उदाहरण (illustrative) हैं।** ये mock-ups बनाने के लिए तैयार किए गए एक छोटे मॉडल से आई हैं (Monte Carlo equities, 169 hand classes पर fictitious play)। रिलीज़ होने वाला इंजन range के किनारे पर एक-दो हाथों से अलग हो सकता है। देखें [Verify before publishing](design/DESIGN.md#verify-before-publishing)।
+> **नीचे दी गई ranges सिर्फ़ उदाहरण (illustrative) हैं।** ये mock-ups बनाने के लिए तैयार किए गए एक छोटे मॉडल से आई हैं (Monte Carlo equities, 169 hand classes पर fictitious play)। रिलीज़ होने वाला इंजन range के किनारे पर एक-दो हाथों से अलग हो सकता है। देखें [Verify before publishing](the design notes)।
 
 ### स्पॉट 1 — बबल पर cutoff से K♠ 9♠
 
@@ -336,7 +335,7 @@ Pushfold फ़्री, ओपन सोर्स, ऑफ़लाइन औ�
 <a id="built-with"></a>
 ## किससे बना है
 
-Tauri 2, ICM और equilibrium सॉल्वर के लिए Rust कोर, सेव किए स्पॉट के लिए SQLite और TypeScript इंटरफ़ेस। हर स्क्रीन का डिज़ाइन सोर्स [`design/`](design/DESIGN.md) में है।
+Tauri 2, ICM और equilibrium सॉल्वर के लिए Rust कोर, सेव किए स्पॉट के लिए SQLite और TypeScript इंटरफ़ेस। हर स्क्रीन का डिज़ाइन सोर्स the design notes में है।
 
 <a id="contributing"></a>
 ## योगदान
