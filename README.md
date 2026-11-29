@@ -359,3 +359,7 @@ Pushfold is a study aid, not a guarantee of results. ICM and equilibrium ranges 
 <sub>push fold calculator · ICM calculator · Nash push fold · SNG bubble · shove chart · sit and go ICM · short stack strategy · free poker tool</sub>
 
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
