@@ -20,7 +20,7 @@ Escribe la situación. Recibes una sola palabra, **SHOVE** o **FOLD**, y todo el
 <a href="https://github.com/CyanMillerSaw/poker-pushfold/releases/latest/download/poker-pushfold.zip"><img src="https://img.shields.io/badge/Download-macOS-ff4438?style=for-the-badge&labelColor=141517" width="164" alt="Descargar la calculadora push fold Pushfold para macOS"></a>
 <a href="https://github.com/CyanMillerSaw/poker-pushfold/releases/latest/download/poker-pushfold.zip"><img src="https://img.shields.io/badge/Download-Linux-ff4438?style=for-the-badge&labelColor=141517" width="156" alt="Descargar la calculadora push fold Pushfold para Linux"></a>
 
-[English](README.md) · **Español** · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [简体中文](README.zh-CN.md) · [ไทย](README.th.md)
+[English](README.md) · **Español** · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
 
 <img src="assets/gifs/shove-or-fold-calculator.gif" width="92%" alt="Calculadora de shove o fold en Pushfold: cuatro manos desde el cutoff con un stack de 5.4 ciegas grandes cambian la respuesta entre SHOVE y FOLD">
 

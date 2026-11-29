@@ -20,7 +20,7 @@ Pushfold Windows, macOS और Linux के लिए एक फ़्री, �
 <a href="https://github.com/CyanMillerSaw/poker-pushfold/releases/latest/download/poker-pushfold.zip"><img src="https://img.shields.io/badge/Download-macOS-ff4438?style=for-the-badge&labelColor=141517" width="164" alt="macOS के लिए Pushfold push fold कैलकुलेटर डाउनलोड करें"></a>
 <a href="https://github.com/CyanMillerSaw/poker-pushfold/releases/latest/download/poker-pushfold.zip"><img src="https://img.shields.io/badge/Download-Linux-ff4438?style=for-the-badge&labelColor=141517" width="156" alt="Linux के लिए Pushfold push fold कैलकुलेटर डाउनलोड करें"></a>
 
-[English](README.md) · [Español](README.es.md) · [العربية](README.ar.md) · **हिन्दी** · [简体中文](README.zh-CN.md) · [ไทย](README.th.md)
+[English](README.md) · [Español](README.es.md) · [العربية](README.ar.md) · **हिन्दी**
 
 <img src="assets/gifs/shove-or-fold-calculator.gif" width="92%" alt="Pushfold में shove या fold कैलकुलेटर: 5.4 big blind stack के साथ cutoff से चार हाथ, जवाब SHOVE और FOLD के बीच बदलता है">
 

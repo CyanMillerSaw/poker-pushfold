@@ -20,7 +20,7 @@ Type the spot. Get one word, **SHOVE** or **FOLD**, and the whole range behind i
 <a href="https://github.com/CyanMillerSaw/poker-pushfold/releases/latest/download/poker-pushfold.zip"><img src="https://img.shields.io/badge/Download-macOS-ff4438?style=for-the-badge&labelColor=141517" width="164" alt="Download Pushfold push fold calculator for macOS"></a>
 <a href="https://github.com/CyanMillerSaw/poker-pushfold/releases/latest/download/poker-pushfold.zip"><img src="https://img.shields.io/badge/Download-Linux-ff4438?style=for-the-badge&labelColor=141517" width="156" alt="Download Pushfold push fold calculator for Linux"></a>
 
-**English** · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [简体中文](README.zh-CN.md) · [ไทย](README.th.md)
+**English** · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
 
 <img src="assets/gifs/shove-or-fold-calculator.gif" width="92%" alt="Shove or fold calculator in Pushfold: four hands from the cutoff on a 5.4 big blind stack switch the answer between SHOVE and FOLD">
 
