@@ -5,6 +5,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
+### Added
+- Prize pool equity shown as a share of the total payout, not only in chips
+- Bubble factor table for three payout structures side by side
+
+### Fixed
+- Shove answers for 9-player final tables at 2-3 big blinds
+
+**Windows 10/11, macOS, Linux. MIT license.**
+
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
