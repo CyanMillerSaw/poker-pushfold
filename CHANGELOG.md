@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.1 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- EV table keeps the same hand order across recalcs
+- ICM chart survives app restart
+
 ## [1.1.0] - 2026-12-02
 
 ### Added
